@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of Mora AI Studio",
+  "description": "A comprehensive digital marketplace and AI-powered production platform similar to Fiverr/Khamsat, featuring advanced image, video, and text generation tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
